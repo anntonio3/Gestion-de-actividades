@@ -51,7 +51,7 @@ public class RecordatorioServiceImpl implements RecordatorioService {
     // Bean auxiliar separado para resolver el problema de self-invocation con @Transactional
     private final RecordatorioCorreosHelper  correosHelper;
 
-    @Value("${app.url-base:http://localhost:4200}")
+    @Value("${app.frontend.url:http://localhost:4200}")
     private String urlBase;
 
     @Override
